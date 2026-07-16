@@ -3,3 +3,8 @@ Jorge Londoño
 Programación  
 Ingeniería Aeronáutica  
 Universidad Pontificia Bolivariana  
+Medellín  
+Antioquia  
+Colombia  
+16/07/2026  
+FIN
